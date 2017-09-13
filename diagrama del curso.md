@@ -1,18 +1,35 @@
 # Diagrama del curso:
 
-	¡Abrimos la inscripción seminario “Sentidos electrónicos: ¿Cómo funcionan los sensores?, dictado por Diego Alberti, en Espacio Pla!
-	Comienza el 06 de Septiembre, los miércoles de 18:30 hs. a 21:00 hs., durante 4 clases.
+	¡Abrimos la inscripción seminario “Sentidos electrónicos: 
+	¿Cómo funcionan los sensores?, dictado por Diego Alberti, en Espacio Pla!
+	Comienza el 06 de Septiembre, los miércoles de 18:30 hs. a 21:00 hs., 
+	durante 4 clases.
 	 
-	En este curso se revisarán los principios electrónicos que permiten convertir sucesos del mundo físico y convertirlos en señales eléctricas. Los principios de funcionamiento de diversos sensores serán explicados para poder   construir sensores adaptados a las necesidades de cada proyecto. También se verán las técnicas fundamentales para adquirir datos del mundo real que serán luego utilizados en diversos proyectos de arte interactivo, interfases de control, robótica y sistemas autónomos utilizando la plataforma Arduino. Orientado a estudiantes de artes electrónicas, multimedia, música experimental, artistas y hobbistas en general con conocimientos mínimos de electricidad y/o electrónica. (no excluyente).
+	En este curso se revisarán los principios electrónicos que permiten 
+	convertir sucesos del mundo físico y convertirlos en señales eléctricas. 
+	Los principios de funcionamiento de diversos sensores serán explicados para 
+	poder   construir sensores adaptados a las necesidades de cada proyecto. 
+	También se verán las técnicas fundamentales para adquirir datos del mundo 
+	real que serán luego utilizados en diversos proyectos de arte interactivo, 
+	interfases de control, robótica y sistemas autónomos utilizando la 
+	plataforma Arduino. Orientado a estudiantes de artes electrónicas, 
+	multimedia, música experimental, artistas y hobbistas en general con 
+	conocimientos mínimos de electricidad y/o electrónica. (no excluyente).
 	 
 	Los fenómenos naturales y su transducción en fenómenos eléctricos:
-	Resistencia variable y sus variantes. El fenómeno piezoeléctrico. Inducción electromagnética.
+	Resistencia variable y sus variantes. 
+	El fenómeno piezoeléctrico. 
+	Inducción electromagnética.
 	 
 	Digitalización de señales continuas y discretas:
-	Tratamiento de las señales eléctricas para lograr mejores resultados. Filtros. Interpretación de la señal: derivar/integrar.
+	Tratamiento de las señales eléctricas para lograr mejores resultados. 
+	Filtros. 
+	Interpretación de la señal: derivar/integrar.
 	 
 	Interfases de digitalización:
-	Cómo usar correctamente el conversor AD en Arduino, capturar datos y dejarlos disponibles para ser usados onboard, registrados en una memoria o transmitidos a otro dispositivo (host).
+	Cómo usar correctamente el conversor AD en Arduino, capturar datos y 
+	dejarlos disponibles para ser usados onboard, registrados en una memoria 
+	o transmitidos a otro dispositivo (host).
 	 
 	Para más información e inscripciones, comunicate a info@espaciopla.com
 
