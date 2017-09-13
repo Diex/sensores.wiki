@@ -5,9 +5,9 @@
 
 
 ## ejemplos y proyectos
-*sensor digital on/off
+* sensor digital on/off
 
-*sensores analógico
+* sensores analógico
 [rotación usando un potenciómetro](http://www.cerebralmeltdown.com/programming_projects/Arduino%20Angle%20Finder/index.html)
 
 
