@@ -1,7 +1,7 @@
 # sensores 2
 
 ## básicos de arduino
-[ver arduino desde 0]
+[ver arduino desde 0](https://github.com/Diex/arduinodesdecero/wiki).  
 
 
 ## ejemplos y proyectos
@@ -24,6 +24,11 @@
 [the potato](https://sites.google.com/site/measuringstuff/the-arduino).  
 [info util tal vez](https://arduino.stackexchange.com/questions/699/how-do-i-know-the-sampling-frequency).  
 [ultra potato](http://www.instructables.com/id/Girino-Fast-Arduino-Oscilloscope/).  
+
+### arduino y midi
+[turial en la page de arduino](https://www.arduino.cc/en/Tutorial/Midi).  
+[ejemplo en makezine](http://www.instructables.com/id/Send-and-Receive-MIDI-with-Arduino/).  
+[programa Hairless](http://projectgus.github.io/hairless-midiserial/).  
 
 
 ### datalogger
