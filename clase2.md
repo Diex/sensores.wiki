@@ -5,11 +5,11 @@
 
 
 ## ejemplos y proyectos
-* sensor digital on/off
-* sensor analógico
+*sensor digital on/off
 
-
+*sensores analógico
 [rotación usando un potenciómetro](http://www.cerebralmeltdown.com/programming_projects/Arduino%20Angle%20Finder/index.html)
+
 
 
 
@@ -24,6 +24,7 @@
 [ultra potato](http://www.instructables.com/id/Girino-Fast-Arduino-Oscilloscope/).  
 
 
+datalogger
 [arduino + 9850](http://webshed.org/wiki/AD9850_Arduino). 
 [MMA7631 @ nubbeo](http://www.nubbeo.com.ar/acelerometro-mma7361-ejes-inclinacion-arduino-nubbeo-549560419xJM)
 [exactamente este board](https://www.sparkfun.com/products/retired/9652)
