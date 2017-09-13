@@ -5,13 +5,15 @@
 
 
 ## ejemplos y proyectos
-* sensor digital on/off
 
-* sensores analógico
+
+### I/O
+[interfases de entrada y salida y Serial](https://github.com/Diex/arduinodesdecero/wiki/Session-2)   
+
+
+
+### arduino AD
 [rotación usando un potenciómetro](http://www.cerebralmeltdown.com/programming_projects/Arduino%20Angle%20Finder/index.html)
-
-
-
 
 [arduino scope](http://hackaday.com/2013/07/08/arduino-oscilloscope-at-five-megasamples-per-second/). 
 [como samplear a las chapas](http://bobdavis321.blogspot.com.ar/2013/06/arduino-powered-3-million-samples-per.html). 
@@ -24,7 +26,7 @@
 [ultra potato](http://www.instructables.com/id/Girino-Fast-Arduino-Oscilloscope/).  
 
 
-datalogger
+### datalogger
 [arduino + 9850](http://webshed.org/wiki/AD9850_Arduino). 
 [MMA7631 @ nubbeo](http://www.nubbeo.com.ar/acelerometro-mma7361-ejes-inclinacion-arduino-nubbeo-549560419xJM)
 [exactamente este board](https://www.sparkfun.com/products/retired/9652)
@@ -40,7 +42,7 @@ datalogger
 [la funcion map](https://github.com/arduino/Arduino/issues/2466)   
 
 
-Balanduino:
+### Balanduino:
 https://www.kickstarter.com/projects/tkjelectronics/balanduino-balancing-robot-kit
 
 
