@@ -11,9 +11,7 @@
 [interfases de entrada y salida y Serial](https://github.com/Diex/arduinodesdecero/wiki/Session-2)   
 
 
-
 ### arduino AD
-[rotación usando un potenciómetro](http://www.cerebralmeltdown.com/programming_projects/Arduino%20Angle%20Finder/index.html)
 
 [arduino scope](http://hackaday.com/2013/07/08/arduino-oscilloscope-at-five-megasamples-per-second/). 
 [como samplear a las chapas](http://bobdavis321.blogspot.com.ar/2013/06/arduino-powered-3-million-samples-per.html). 
@@ -30,25 +28,23 @@
 [ejemplo en makezine](http://www.instructables.com/id/Send-and-Receive-MIDI-with-Arduino/).  
 [programa Hairless](http://projectgus.github.io/hairless-midiserial/).  
 
+## sensores
 
-### datalogger
-[arduino + 9850](http://webshed.org/wiki/AD9850_Arduino). 
-[MMA7631 @ nubbeo](http://www.nubbeo.com.ar/acelerometro-mma7361-ejes-inclinacion-arduino-nubbeo-549560419xJM)
-[exactamente este board](https://www.sparkfun.com/products/retired/9652)
-[ADXL335](https://www.sparkfun.com/products/9269)
+la referencia obligada sobre todos los sensores es la página de sensores en el sitio de [robots argentina](http://robots-argentina.com.ar/Sensores_general.htm). 
 
+ldr y resistivos en general
+agua y huemedad
 
-[Gyros y accele](http://www.robotshop.com/blog/en/arduino-5-minute-tutorials-lesson-7-accelerometers-gyros-imus-3634).  
-[otro tutorial](https://www.sparkfun.com/pages/accel_gyro_guide)  
-[MPU6050](http://playground.arduino.cc/Main/MPU-6050)  
-[guide to gyro / accel](http://forum.arduino.cc/index.php/topic,58048.0.html)  
-[angulos con atan2](https://www.electronicsblog.net/simple-angle-meter-using-adxl335-accelerometer-arduino/)
-[zero calibration](http://www.nxp.com/docs/en/application-note/AN3447.pdf)   
+distancia ultrasónico e infrarojo
+piezoelectricos y micrófonos electret
+barreras opticas, encoders opticos y detectores de linea usando IR
+sensores mágneticos y de efecto hall
+temperatura usando lm37
+
 [la funcion map](https://github.com/arduino/Arduino/issues/2466)   
+[rotación usando un potenciómetro](http://www.cerebralmeltdown.com/programming_projects/Arduino%20Angle%20Finder/index.html)
+sensor de inclinación con pote (función map: hallar la pendiente, resolver para 1 punto conocido)
+https://www.mathsisfun.com/algebra/line-equation-2points.html
 
 
-### Balanduino:
-https://www.kickstarter.com/projects/tkjelectronics/balanduino-balancing-robot-kit
 
-
-http://www.nubbeo.com.ar/acelerometro-mma7361-ejes-inclinacion-arduino-nubbeo-549560419xJM
