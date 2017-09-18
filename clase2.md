@@ -47,4 +47,11 @@ sensor de inclinación con pote (función map: hallar la pendiente, resolver par
 https://www.mathsisfun.com/algebra/line-equation-2points.html
 
 
+## filtros
+[un primer acercamiento. sacar promedios](https://stackoverflow.com/questions/38918530/simple-low-pass-filter-in-fixed-point#38927630).  
+[varios filtros bien explicados](https://www.norwegiancreations.com/2016/03/arduino-tutorial-simple-high-pass-band-pass-and-band-stop-filtering/).  
+[una librería de filtros digitales](http://playground.arduino.cc/Code/Filters).  
+[interpolaciones](http://andybrown.me.uk/2010/12/05/animation-on-the-arduino-with-easing-functions/).  
+
+
 
