@@ -2,6 +2,8 @@
 
 ## MPU6050
 
+el [mpu](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/).  
+
 En mi proyecto estoy utilizando [nodemcu] con arduino IDE.
 la documentación de la librería esta [aca](https://arduino-esp8266.readthedocs.io/en/latest/boards.html#nodemcu-1-0)
 el pinout del nodemcu es [este](https://iotbytes.wordpress.com/nodemcu-pinout/) pero sucede que los nombres de los pines difieren de lo que es en arduino standar.
@@ -10,7 +12,7 @@ el pinout del nodemcu es [este](https://iotbytes.wordpress.com/nodemcu-pinout/) 
 el sensor [MPU6050](http://playground.arduino.cc/Main/MPU-6050) y todos sus breakout/versiones.
 yo estoy usando este que compré en [nubbeo](http://www.nubbeo.com.ar/modulo-acelerometro-giroscopo-mpu6050-ejes-arduino-nubbeo-549563082xJM). 
 
-el sensor lo estoy leyendo utilizando la librería [i2cdevlib](https://github.com/jrowberg/i2cdevlib) que trae una tonelada de dispositivos I2C ya abstraídos en una interfase común.
+el sensor lo estoy leyendo utilizando la librería [i2cdevlib](https://github.com/jrowberg/i2cdevlib) que trae una tonelada de dispositivos I2C ya abstraídos en una interfase común. [aca](https://www.i2cdevlib.com/devices/mpu6050#source) toda la data de la lib.
 
 hay que ver bien en la placa que uso que pines asigno al I2C. el problema viene cuando quiero usar una placa como nodemcu que no es del todo compatible con Wire.h
 en mi caso tuve que hacer:
@@ -24,7 +26,12 @@ en mi caso tuve que hacer:
 
 [quaterniones son la posta](https://www.i2cdevlib.com/forums/topic/59-understanding-quaternions/).  
 [y como el DMP del MPU computa y devuelve un q a partir de la data del gyro+accel](http://www.geekmomprojects.com/mpu-6050-dmp-data-from-i2cdevlib/). 
+[alta nerdosidad en cuarterniones](http://noelhughes.net/). 
 
+
+
+
+### varios
 [Gyros y accele](http://www.robotshop.com/blog/en/arduino-5-minute-tutorials-lesson-7-accelerometers-gyros-imus-3634).  
 [otro tutorial](https://www.sparkfun.com/pages/accel_gyro_guide)  
 
