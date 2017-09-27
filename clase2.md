@@ -23,6 +23,7 @@
 [the potato](https://sites.google.com/site/measuringstuff/the-arduino).  
 [info util tal vez](https://arduino.stackexchange.com/questions/699/how-do-i-know-the-sampling-frequency).  
 [ultra potato](http://www.instructables.com/id/Girino-Fast-Arduino-Oscilloscope/).  
+[todos los plotters habidos y por haber](https://arduino.stackexchange.com/questions/1180/serial-data-plotting-programs).  
 [analog referenc](file:///Applications/Arduino.app/Contents/Java/reference/www.arduino.cc/en/Reference/AnalogRead.html).  
 
 ### arduino y midi
